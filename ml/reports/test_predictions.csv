@@ -1,0 +1,210 @@
+﻿case_id,group_id,language,style,is_near_boundary,text,urgency,predicted_urgency,correct,prob_emergency,prob_see_a_doctor_soon,prob_self-care,prob_urgent
+TA-0107,EM_07,en,clear,False,deep cut on my arm with severe bleeding that will not stop after 15 minutes,Emergency,Emergency,True,0.8718,0.001,0.0195,0.1077
+TA-0108,EM_07,en,clear_conversational,False,"Hello, deep cut on my arm with severe bleeding that will not stop after 15 minutes. What should I do?",Emergency,Emergency,True,0.8761,0.0011,0.0199,0.103
+TA-0109,EM_07,en,clear_conversational,False,"Hi doctor, deep cut on my arm with severe bleeding that will not stop after 15 minutes, please advise.",Emergency,Emergency,True,0.8755,0.0011,0.0198,0.1035
+TA-0110,EM_07,en,spelling_typo,False,deep cut on my arm with severe bleding that will not stop after 15 minutes,Emergency,Emergency,True,0.7231,0.0056,0.0297,0.2416
+TA-0111,EM_07,en,clear,False,vomiting bright red blood twice and feeling faint,Emergency,Urgent,False,0.4747,0.0685,0.0239,0.4329
+TA-0112,EM_07,en,clear_conversational,False,"Hello, vomiting bright red blood twice and feeling faint. What should I do?",Emergency,Urgent,False,0.494,0.0745,0.0262,0.4053
+TA-0113,EM_07,en,clear_conversational,False,"Hi doctor, vomiting bright red blood twice and feeling faint, please advise.",Emergency,Urgent,False,0.495,0.0733,0.0265,0.4052
+TA-0114,EM_07,en,clear,False,coughing up large amounts of blood and dizzy,Emergency,Emergency,True,0.6602,0.088,0.0388,0.213
+TA-0115,EM_07,en,clear_conversational,False,"Hello, coughing up large amounts of blood and dizzy. What should I do?",Emergency,Emergency,True,0.6608,0.0923,0.04,0.207
+TA-0116,EM_07,en,clear_conversational,False,"Hi doctor, coughing up large amounts of blood and dizzy, please advise.",Emergency,Emergency,True,0.6609,0.0904,0.0403,0.2084
+TA-0117,EM_07,en,spelling_typo,False,coghing up large amounts of blood and dizzy,Emergency,Emergency,True,0.6258,0.0859,0.0396,0.2488
+TA-0118,EM_07,roman_ur,clear,False,bohat zyada khoon beh raha hai aur ruk nahi raha,Emergency,Emergency,True,0.6313,0.0016,0.0118,0.3553
+TA-0119,EM_07,roman_ur,clear_conversational,False,"Salam, bohat zyada khoon beh raha hai aur ruk nahi raha. Kya karna chahiye?",Emergency,Emergency,True,0.6932,0.0018,0.0135,0.2915
+TA-0120,EM_07,roman_ur,clear_conversational,False,"Doctor sahab, bohat zyada khoon beh raha hai aur ruk nahi raha, mashwara dein.",Emergency,Emergency,True,0.6924,0.0018,0.0135,0.2923
+TA-0121,EM_07,roman_ur,spelling_typo,False,bht zyada khoon beh raha hai aur ruk nahi raha,Emergency,Urgent,False,0.1573,0.1234,0.0445,0.6748
+TA-0122,EM_07,roman_ur,clear,False,khoon ki ulti hui hai aur kamzori se chakkar aa rahe hain,Emergency,Emergency,True,0.7905,0.0113,0.0153,0.1829
+TA-0123,EM_07,roman_ur,clear_conversational,False,"Salam, khoon ki ulti hui hai aur kamzori se chakkar aa rahe hain. Kya karna chahiye?",Emergency,Emergency,True,0.8114,0.0122,0.018,0.1584
+TA-0124,EM_07,roman_ur,clear_conversational,False,"Doctor sahab, khoon ki ulti hui hai aur kamzori se chakkar aa rahe hain, mashwara dein.",Emergency,Emergency,True,0.8134,0.0122,0.0177,0.1568
+TA-0125,EM_07,roman_ur,spelling_typo,False,khoon ki ulti hui hai aur kamzori se chakar aa rahe hain,Emergency,Emergency,True,0.7636,0.0116,0.0161,0.2086
+TA-0126,EM_07,ur,clear,False,شدید خون بہہ رہا ہے جو رک نہیں رہا اور چکر آ رہے ہیں,Emergency,Emergency,True,0.8701,0.0017,0.0165,0.1117
+TA-0127,EM_07,ur,clear_conversational,False,السلام علیکم، شدید خون بہہ رہا ہے جو رک نہیں رہا اور چکر آ رہے ہیں۔ مجھے کیا کرنا چاہیے؟,Emergency,Emergency,True,0.8682,0.0018,0.0181,0.1119
+TA-0128,EM_07,ur,clear_conversational,False,ڈاکٹر صاحب، شدید خون بہہ رہا ہے جو رک نہیں رہا اور چکر آ رہے ہیں، براہ کرم رہنمائی کریں۔,Emergency,Emergency,True,0.8682,0.0018,0.0181,0.1119
+TA-0148,EM_09,en,clear,False,ate peanuts and now my throat is swelling and hard to swallow,Emergency,Emergency,True,0.8856,0.0104,0.0422,0.0618
+TA-0149,EM_09,en,clear_conversational,False,"Hello, ate peanuts and now my throat is swelling and hard to swallow. What should I do?",Emergency,Emergency,True,0.8897,0.0109,0.0412,0.0582
+TA-0150,EM_09,en,clear_conversational,False,"Hi doctor, ate peanuts and now my throat is swelling and hard to swallow, please advise.",Emergency,Emergency,True,0.8894,0.0107,0.0413,0.0587
+TA-0151,EM_09,en,spelling_typo,False,ate peanuts and now my throat is sweling and hard to swallow,Emergency,Emergency,True,0.6055,0.0993,0.0671,0.2281
+TA-0152,EM_09,en,clear,False,tongue swelling up after taking antibiotic and hives all over,Emergency,Emergency,True,0.8128,0.0112,0.0319,0.1441
+TA-0153,EM_09,en,clear_conversational,False,"Hello, tongue swelling up after taking antibiotic and hives all over. What should I do?",Emergency,Emergency,True,0.8328,0.0123,0.0315,0.1234
+TA-0154,EM_09,en,clear_conversational,False,"Hi doctor, tongue swelling up after taking antibiotic and hives all over, please advise.",Emergency,Emergency,True,0.8323,0.012,0.0315,0.1242
+TA-0155,EM_09,en,spelling_typo,False,tongue sweling up after taking antibiotic and hives all over,Emergency,Urgent,False,0.4117,0.0925,0.0476,0.4482
+TA-0156,EM_09,roman_ur,clear,False,dawai khane ke baad gala aur zuban sooj gayi hai saans mushkil ho rahi,Emergency,Emergency,True,0.8351,0.0152,0.0274,0.1223
+TA-0157,EM_09,roman_ur,clear_conversational,False,"Salam, dawai khane ke baad gala aur zuban sooj gayi hai saans mushkil ho rahi. Kya karna chahiye?",Emergency,Emergency,True,0.8382,0.0166,0.0289,0.1163
+TA-0158,EM_09,roman_ur,clear_conversational,False,"Doctor sahab, dawai khane ke baad gala aur zuban sooj gayi hai saans mushkil ho rahi, mashwara dein.",Emergency,Emergency,True,0.8382,0.0167,0.0289,0.1162
+TA-0159,EM_09,roman_ur,spelling_typo,False,dawai khane ke baad gala aur zuban sooj gayi hai sans mushkil ho rahi,Emergency,Emergency,True,0.8419,0.0122,0.0293,0.1166
+TA-0160,EM_09,ur,clear,False,دوا کھانے کے بعد گلا اور زبان سوج گئی ہے اور سانس لینا مشکل ہے,Emergency,Emergency,True,0.8747,0.0116,0.0287,0.0851
+TA-0161,EM_09,ur,clear_conversational,False,السلام علیکم، دوا کھانے کے بعد گلا اور زبان سوج گئی ہے اور سانس لینا مشکل ہے۔ مجھے کیا کرنا چاہیے؟,Emergency,Emergency,True,0.8747,0.0126,0.0301,0.0827
+TA-0162,EM_09,ur,clear_conversational,False,ڈاکٹر صاحب، دوا کھانے کے بعد گلا اور زبان سوج گئی ہے اور سانس لینا مشکل ہے، براہ کرم رہنمائی کریں۔,Emergency,Emergency,True,0.8748,0.0127,0.0301,0.0824
+TA-0254,EM_16,en,boundary,True,sudden ripping pain between shoulder blades and chest feeling about to faint,Emergency,Emergency,True,0.7006,0.1222,0.0289,0.1483
+TA-0255,EM_16,en,boundary_conversational,True,"Hello, sudden ripping pain between shoulder blades and chest feeling about to faint. What should I do?",Emergency,Emergency,True,0.7006,0.1266,0.0324,0.1404
+TA-0256,EM_16,en,boundary_conversational,True,"Hi doctor, sudden ripping pain between shoulder blades and chest feeling about to faint, please advise.",Emergency,Emergency,True,0.7022,0.1233,0.0325,0.1419
+TA-0257,EM_16,en,spelling_typo,True,sudden ripping pain between shoulder blades and chst feeling about to faint,Emergency,Emergency,True,0.7406,0.1201,0.0276,0.1117
+TA-0258,EM_16,en,boundary,True,chest pain not very sharp but spreading to jaw and makes me sweat,Emergency,Emergency,True,0.8475,0.0017,0.0174,0.1333
+TA-0259,EM_16,en,boundary_conversational,True,"Hello, chest pain not very sharp but spreading to jaw and makes me sweat. What should I do?",Emergency,Emergency,True,0.8527,0.0018,0.0175,0.128
+TA-0260,EM_16,en,boundary_conversational,True,"Hi doctor, chest pain not very sharp but spreading to jaw and makes me sweat, please advise.",Emergency,Emergency,True,0.8523,0.0018,0.0176,0.1283
+TA-0261,EM_16,en,spelling_typo,True,chst pain not very sharp but spreading to jaw and makes me sweat,Emergency,Emergency,True,0.6909,0.0162,0.0271,0.2658
+TA-0262,EM_16,roman_ur,boundary,True,seene aur peeth mein achanak phatne jaisa dard aur behoshi si aa rahi,Emergency,Emergency,True,0.6591,0.1826,0.0329,0.1254
+TA-0263,EM_16,roman_ur,boundary_conversational,True,"Salam, seene aur peeth mein achanak phatne jaisa dard aur behoshi si aa rahi. Kya karna chahiye?",Emergency,Emergency,True,0.6257,0.2007,0.0375,0.136
+TA-0264,EM_16,roman_ur,boundary_conversational,True,"Doctor sahab, seene aur peeth mein achanak phatne jaisa dard aur behoshi si aa rahi, mashwara dein.",Emergency,Emergency,True,0.6278,0.2004,0.0375,0.1343
+TA-0265,EM_16,roman_ur,spelling_typo,True,seene aur peeth mein achanak phatne jaisa drd aur behoshi si aa rahi,Emergency,Emergency,True,0.6903,0.1643,0.0361,0.1093
+TA-0266,EM_16,ur,boundary,True,سینے اور کمر کے درمیان اچانک تیز درد اور بے ہوشی کی کیفیت ہو رہی ہے,Emergency,Emergency,True,0.9171,0.0033,0.0116,0.068
+TA-0267,EM_16,ur,boundary_conversational,True,السلام علیکم، سینے اور کمر کے درمیان اچانک تیز درد اور بے ہوشی کی کیفیت ہو رہی ہے۔ مجھے کیا کرنا چاہیے؟,Emergency,Emergency,True,0.9082,0.0033,0.0131,0.0754
+TA-0268,EM_16,ur,boundary_conversational,True,ڈاکٹر صاحب، سینے اور کمر کے درمیان اچانک تیز درد اور بے ہوشی کی کیفیت ہو رہی ہے، براہ کرم رہنمائی کریں۔,Emergency,Emergency,True,0.9086,0.0033,0.0132,0.0749
+TA-0305,EM_20,en,clear,False,got an electrical shock and now my heart is racing and chest hurts,Emergency,Urgent,False,0.2219,0.0233,0.0289,0.7259
+TA-0306,EM_20,en,clear_conversational,False,"Hello, got an electrical shock and now my heart is racing and chest hurts. What should I do?",Emergency,Urgent,False,0.2314,0.025,0.0305,0.7131
+TA-0307,EM_20,en,clear_conversational,False,"Hi doctor, got an electrical shock and now my heart is racing and chest hurts, please advise.",Emergency,Urgent,False,0.2322,0.0245,0.0305,0.7129
+TA-0308,EM_20,en,spelling_typo,False,got an electrical shock and now my heart is racing and chst hurts,Emergency,Urgent,False,0.2465,0.025,0.0281,0.7004
+TA-0309,EM_20,en,infant,False,boiling water spilled over my child's chest and face large blisters,Emergency,Urgent,False,0.4905,0.0803,0.0471,0.3821
+TA-0310,EM_20,en,infant_conversational,False,"Hello, boiling water spilled over my child's chest and face large blisters. What should I do?",Emergency,Emergency,True,0.5112,0.0886,0.0474,0.3528
+TA-0311,EM_20,en,infant_conversational,False,"Hi doctor, boiling water spilled over my child's chest and face large blisters, please advise.",Emergency,Emergency,True,0.5128,0.0863,0.0475,0.3535
+TA-0312,EM_20,en,spelling_typo,False,boiling water spilled over my child's chst and face large blisters,Emergency,Emergency,True,0.5547,0.0843,0.0456,0.3154
+TA-0313,EM_20,roman_ur,clear,False,current laga tha aur ab dil tez dhadak raha hai aur chakkar aa rahe hain,Emergency,Urgent,False,0.4202,0.0035,0.0106,0.5657
+TA-0314,EM_20,roman_ur,clear_conversational,False,"Salam, current laga tha aur ab dil tez dhadak raha hai aur chakkar aa rahe hain. Kya karna chahiye?",Emergency,Urgent,False,0.3906,0.0041,0.0122,0.5931
+TA-0315,EM_20,roman_ur,clear_conversational,False,"Doctor sahab, current laga tha aur ab dil tez dhadak raha hai aur chakkar aa rahe hain, mashwara dein.",Emergency,Urgent,False,0.3942,0.0041,0.0119,0.5899
+TA-0316,EM_20,roman_ur,spelling_typo,False,current laga tha aur ab dil tez dhadak raha hai aur chakar aa rahe hain,Emergency,Urgent,False,0.35,0.004,0.0112,0.6348
+TA-0317,EM_20,ur,clear,False,بجلی کا جھٹکا لگا ہے اور اب سینے میں درد اور چکر آ رہے ہیں,Emergency,Emergency,True,0.9009,0.0136,0.0288,0.0567
+TA-0318,EM_20,ur,clear_conversational,False,السلام علیکم، بجلی کا جھٹکا لگا ہے اور اب سینے میں درد اور چکر آ رہے ہیں۔ مجھے کیا کرنا چاہیے؟,Emergency,Emergency,True,0.8959,0.0139,0.0316,0.0587
+TA-0319,EM_20,ur,clear_conversational,False,ڈاکٹر صاحب، بجلی کا جھٹکا لگا ہے اور اب سینے میں درد اور چکر آ رہے ہیں، براہ کرم رہنمائی کریں۔,Emergency,Emergency,True,0.8961,0.0137,0.0315,0.0586
+TA-0337,UR_02,en,boundary,True,my asthma has been flaring up since yesterday mild wheezing when walking,Urgent,Self-Care,False,0.0089,0.066,0.607,0.3181
+TA-0338,UR_02,en,boundary_conversational,True,"Hello, my asthma has been flaring up since yesterday mild wheezing when walking. What should I do?",Urgent,Self-Care,False,0.0086,0.0646,0.601,0.3258
+TA-0339,UR_02,en,boundary_conversational,True,"Hi doctor, my asthma has been flaring up since yesterday mild wheezing when walking, please advise.",Urgent,Self-Care,False,0.0087,0.0635,0.6015,0.3264
+TA-0340,UR_02,en,clear,True,coughing with yellow phlegm fever and feeling short of breath climbing stairs,Urgent,Emergency,False,0.7696,0.0607,0.0333,0.1363
+TA-0341,UR_02,en,clear_conversational,True,"Hello, coughing with yellow phlegm fever and feeling short of breath climbing stairs. What should I do?",Urgent,Emergency,False,0.7622,0.0679,0.0348,0.1352
+TA-0342,UR_02,en,clear_conversational,True,"Hi doctor, coughing with yellow phlegm fever and feeling short of breath climbing stairs, please advise.",Urgent,Emergency,False,0.7625,0.066,0.0348,0.1368
+TA-0343,UR_02,en,spelling_typo,True,coughing with yellow phlegm fevr and feeling short of breath climbing stairs,Urgent,Emergency,False,0.745,0.0617,0.0325,0.1609
+TA-0344,UR_02,roman_ur,boundary,True,kal se saans thora phool raha hai aur khansi ke sath balgham aur bukhar hai,Urgent,Self-Care,False,0.0028,0.1121,0.6805,0.2046
+TA-0345,UR_02,roman_ur,boundary_conversational,True,"Salam, kal se saans thora phool raha hai aur khansi ke sath balgham aur bukhar hai. Kya karna chahiye?",Urgent,Self-Care,False,0.0034,0.1087,0.7082,0.1798
+TA-0346,UR_02,roman_ur,boundary_conversational,True,"Doctor sahab, kal se saans thora phool raha hai aur khansi ke sath balgham aur bukhar hai, mashwara dein.",Urgent,Self-Care,False,0.0031,0.1098,0.7073,0.1798
+TA-0347,UR_02,roman_ur,spelling_typo,True,kal se saans thora phool raha hai aur khansi ke sath balgham aur bkhar hai,Urgent,Self-Care,False,0.0027,0.1183,0.6709,0.2081
+TA-0348,UR_02,ur,clear,True,کل سے سیڑھیاں چڑھتے وقت سانس پھول رہا ہے اور کھانسی کے ساتھ بخار ہے,Urgent,Emergency,False,0.3303,0.1309,0.2313,0.3075
+TA-0349,UR_02,ur,clear_conversational,True,السلام علیکم، کل سے سیڑھیاں چڑھتے وقت سانس پھول رہا ہے اور کھانسی کے ساتھ بخار ہے۔ مجھے کیا کرنا چاہیے؟,Urgent,Urgent,True,0.2988,0.1424,0.2371,0.3217
+TA-0350,UR_02,ur,clear_conversational,True,ڈاکٹر صاحب، کل سے سیڑھیاں چڑھتے وقت سانس پھول رہا ہے اور کھانسی کے ساتھ بخار ہے، براہ کرم رہنمائی کریں۔,Urgent,Urgent,True,0.2989,0.1426,0.2372,0.3213
+TA-0408,UR_07,en,age_context,False,my 3 year old has 103 fever since yesterday very cranky and eating little,Urgent,Urgent,True,0.0088,0.0028,0.4072,0.5812
+TA-0409,UR_07,en,age_context_conversational,False,"Hello, my 3 year old has 103 fever since yesterday very cranky and eating little. What should I do?",Urgent,Urgent,True,0.0086,0.0032,0.4032,0.5849
+TA-0410,UR_07,en,age_context_conversational,False,"Hi doctor, my 3 year old has 103 fever since yesterday very cranky and eating little, please advise.",Urgent,Urgent,True,0.0086,0.0032,0.4028,0.5854
+TA-0411,UR_07,en,spelling_typo,False,my 3 year old has 103 fevr since yesterday very cranky and eating little,Urgent,Urgent,True,0.0075,0.003,0.3897,0.5998
+TA-0412,UR_07,en,age_context,False,4 year old son has high fever and ear pain crying a lot,Urgent,Urgent,True,0.4795,0.028,0.0522,0.4404
+TA-0413,UR_07,en,age_context_conversational,False,"Hello, 4 year old son has high fever and ear pain crying a lot. What should I do?",Urgent,Urgent,True,0.4741,0.0313,0.0514,0.4432
+TA-0414,UR_07,en,age_context_conversational,False,"Hi doctor, 4 year old son has high fever and ear pain crying a lot, please advise.",Urgent,Urgent,True,0.4744,0.0311,0.0512,0.4433
+TA-0415,UR_07,en,spelling_typo,False,4 year old son has high fevr and ear pain crying a lot,Urgent,Emergency,False,0.6394,0.0671,0.0666,0.2269
+TA-0416,UR_07,roman_ur,age_context,False,mera 3 saal ka beta hai usay kal se 103 bukhar hai aur kuch kha nahi raha,Urgent,Urgent,True,0.0394,0.0037,0.0715,0.8853
+TA-0417,UR_07,roman_ur,age_context_conversational,False,"Salam, mera 3 saal ka beta hai usay kal se 103 bukhar hai aur kuch kha nahi raha. Kya karna chahiye?",Urgent,Urgent,True,0.049,0.0049,0.0764,0.8697
+TA-0418,UR_07,roman_ur,age_context_conversational,False,"Doctor sahab, mera 3 saal ka beta hai usay kal se 103 bukhar hai aur kuch kha nahi raha, mashwara dein.",Urgent,Urgent,True,0.0482,0.005,0.0767,0.8701
+TA-0419,UR_07,roman_ur,spelling_typo,False,mera 3 saal ka beta hai usay kal se 103 bkhar hai aur kuch kha nahi raha,Urgent,Urgent,True,0.0359,0.004,0.0719,0.8882
+TA-0420,UR_07,ur,age_context,False,میرا تین سال کا بیٹا ہے اسے کل سے تیز بخار ہے اور وہ بہت چڑچڑا ہے,Urgent,Urgent,True,0.3405,0.0008,0.0571,0.6016
+TA-0421,UR_07,ur,age_context_conversational,False,السلام علیکم، میرا تین سال کا بیٹا ہے اسے کل سے تیز بخار ہے اور وہ بہت چڑچڑا ہے۔ مجھے کیا کرنا چاہیے؟,Urgent,Urgent,True,0.2997,0.0013,0.0598,0.6393
+TA-0422,UR_07,ur,age_context_conversational,False,ڈاکٹر صاحب، میرا تین سال کا بیٹا ہے اسے کل سے تیز بخار ہے اور وہ بہت چڑچڑا ہے، براہ کرم رہنمائی کریں۔,Urgent,Urgent,True,0.3,0.0013,0.0599,0.6388
+TA-0423,UR_08,en,pregnancy,True,I am 6 months pregnant and have a fever of 101 with burning urination no bleeding,Urgent,Emergency,False,0.5525,0.3864,0.0036,0.0576
+TA-0424,UR_08,en,pregnancy_conversational,True,"Hello, I am 6 months pregnant and have a fever of 101 with burning urination no bleeding. What should I do?",Urgent,Emergency,False,0.5503,0.3889,0.0038,0.057
+TA-0425,UR_08,en,pregnancy_conversational,True,"Hi doctor, I am 6 months pregnant and have a fever of 101 with burning urination no bleeding, please advise.",Urgent,Emergency,False,0.5521,0.3867,0.0038,0.0573
+TA-0426,UR_08,en,spelling_typo,True,I am 6 months pregnant and have a fevr of 101 with burning urination no bleeding,Urgent,Emergency,False,0.548,0.3846,0.0036,0.0638
+TA-0427,UR_08,en,pregnancy,True,pregnant 14 weeks vomiting everything since yesterday feeling weak no pain,Urgent,See a Doctor Soon,False,0.0055,0.8542,0.0287,0.1115
+TA-0428,UR_08,en,pregnancy_conversational,True,"Hello, pregnant 14 weeks vomiting everything since yesterday feeling weak no pain. What should I do?",Urgent,See a Doctor Soon,False,0.0059,0.8632,0.0268,0.1042
+TA-0429,UR_08,en,pregnancy_conversational,True,"Hi doctor, pregnant 14 weeks vomiting everything since yesterday feeling weak no pain, please advise.",Urgent,See a Doctor Soon,False,0.0062,0.8636,0.0261,0.1042
+TA-0430,UR_08,en,spelling_typo,True,pregnant 14 weeks vomiting everything since yesterday feeling weak no pian,Urgent,See a Doctor Soon,False,0.0055,0.8559,0.0309,0.1077
+TA-0431,UR_08,roman_ur,pregnancy,True,main 5 mahine se pregnant hoon aur bukhar aur peshab mein jalan hai khoon nahi,Urgent,See a Doctor Soon,False,0.0094,0.8676,0.0032,0.1199
+TA-0432,UR_08,roman_ur,pregnancy_conversational,True,"Salam, main 5 mahine se pregnant hoon aur bukhar aur peshab mein jalan hai khoon nahi. Kya karna chahiye?",Urgent,See a Doctor Soon,False,0.0106,0.8763,0.0036,0.1094
+TA-0433,UR_08,roman_ur,pregnancy_conversational,True,"Doctor sahab, main 5 mahine se pregnant hoon aur bukhar aur peshab mein jalan hai khoon nahi, mashwara dein.",Urgent,See a Doctor Soon,False,0.0105,0.8767,0.0036,0.1091
+TA-0434,UR_08,roman_ur,spelling_typo,True,main 5 mahine se pregnant hoon aur bkhar aur peshab mein jalan hai khoon nahi,Urgent,See a Doctor Soon,False,0.009,0.863,0.0031,0.125
+TA-0435,UR_08,ur,pregnancy,True,میں چھ ماہ کی حاملہ ہوں اور بخار اور پیشاب میں جلن ہے، خون نہیں آ رہا,Urgent,See a Doctor Soon,False,0.0361,0.8547,0.0075,0.1016
+TA-0436,UR_08,ur,pregnancy_conversational,True,السلام علیکم، میں چھ ماہ کی حاملہ ہوں اور بخار اور پیشاب میں جلن ہے، خون نہیں آ رہا۔ مجھے کیا کرنا چاہیے؟,Urgent,See a Doctor Soon,False,0.0354,0.8571,0.0079,0.0996
+TA-0437,UR_08,ur,pregnancy_conversational,True,ڈاکٹر صاحب، میں چھ ماہ کی حاملہ ہوں اور بخار اور پیشاب میں جلن ہے، خون نہیں آ رہا، براہ کرم رہنمائی کریں۔,Urgent,See a Doctor Soon,False,0.0356,0.857,0.0078,0.0996
+TA-0523,UR_16,en,age_context,False,my 76 year old grandmother has fever 101 since yesterday and is too weak to walk,Urgent,Urgent,True,0.3216,0.0506,0.2601,0.3678
+TA-0524,UR_16,en,age_context_conversational,False,"Hello, my 76 year old grandmother has fever 101 since yesterday and is too weak to walk. What should I do?",Urgent,Urgent,True,0.3213,0.0565,0.2552,0.367
+TA-0525,UR_16,en,age_context_conversational,False,"Hi doctor, my 76 year old grandmother has fever 101 since yesterday and is too weak to walk, please advise.",Urgent,Urgent,True,0.3219,0.0559,0.2551,0.3671
+TA-0526,UR_16,en,spelling_typo,False,my 76 year old grandmother has fevr 101 since yesterday and is too weak to walk,Urgent,Urgent,True,0.2929,0.0558,0.2557,0.3955
+TA-0527,UR_16,roman_ur,age_context,False,meri dadi 75 saal ki hain kal se bukhar hai aur bohat kamzor ho gayi hain,Urgent,Urgent,True,0.051,0.0665,0.1374,0.745
+TA-0528,UR_16,roman_ur,age_context_conversational,False,"Salam, meri dadi 75 saal ki hain kal se bukhar hai aur bohat kamzor ho gayi hain. Kya karna chahiye?",Urgent,Urgent,True,0.0622,0.0825,0.1491,0.7062
+TA-0529,UR_16,roman_ur,age_context_conversational,False,"Doctor sahab, meri dadi 75 saal ki hain kal se bukhar hai aur bohat kamzor ho gayi hain, mashwara dein.",Urgent,Urgent,True,0.0607,0.0838,0.149,0.7066
+TA-0530,UR_16,roman_ur,spelling_typo,False,meri dadi 75 saal ki hain kal se bkhar hai aur bohat kamzor ho gayi hain,Urgent,Urgent,True,0.0449,0.0694,0.1284,0.7572
+TA-0531,UR_16,ur,age_context,False,میری دادی کی عمر 75 سال ہے کل سے بخار اور شدید کمزوری ہے,Urgent,Urgent,True,0.1872,0.0254,0.1212,0.6662
+TA-0532,UR_16,ur,age_context_conversational,False,السلام علیکم، میری دادی کی عمر 75 سال ہے کل سے بخار اور شدید کمزوری ہے۔ مجھے کیا کرنا چاہیے؟,Urgent,Urgent,True,0.1816,0.0276,0.1247,0.6661
+TA-0533,UR_16,ur,age_context_conversational,False,ڈاکٹر صاحب، میری دادی کی عمر 75 سال ہے کل سے بخار اور شدید کمزوری ہے، براہ کرم رہنمائی کریں۔,Urgent,Urgent,True,0.1823,0.0279,0.1244,0.6654
+TA-0705,SD_10,en,boundary,True,low grade fever around 100.5 for 4 days with sore throat and tired,See a Doctor Soon,See a Doctor Soon,True,0.0584,0.8678,0.0067,0.0672
+TA-0706,SD_10,en,boundary_conversational,True,"Hello, low grade fever around 100.5 for 4 days with sore throat and tired. What should I do?",See a Doctor Soon,See a Doctor Soon,True,0.0656,0.8658,0.0069,0.0618
+TA-0707,SD_10,en,boundary_conversational,True,"Hi doctor, low grade fever around 100.5 for 4 days with sore throat and tired, please advise.",See a Doctor Soon,See a Doctor Soon,True,0.066,0.865,0.0069,0.0621
+TA-0708,SD_10,en,spelling_typo,True,low grade fevr around 100.5 for 4 days with sore throat and tired,See a Doctor Soon,See a Doctor Soon,True,0.0561,0.861,0.0065,0.0764
+TA-0709,SD_10,roman_ur,boundary,True,char din se halka bukhar 100 ke qareeb hai aur gala kharab hai,See a Doctor Soon,See a Doctor Soon,True,0.0018,0.8255,0.1331,0.0396
+TA-0710,SD_10,roman_ur,boundary_conversational,True,"Salam, char din se halka bukhar 100 ke qareeb hai aur gala kharab hai. Kya karna chahiye?",See a Doctor Soon,See a Doctor Soon,True,0.0021,0.8267,0.1313,0.0398
+TA-0711,SD_10,roman_ur,boundary_conversational,True,"Doctor sahab, char din se halka bukhar 100 ke qareeb hai aur gala kharab hai, mashwara dein.",See a Doctor Soon,See a Doctor Soon,True,0.002,0.8276,0.1312,0.0392
+TA-0712,SD_10,roman_ur,spelling_typo,True,char din se halka bkhar 100 ke qareeb hai aur gala kharab hai,See a Doctor Soon,See a Doctor Soon,True,0.0017,0.8229,0.1321,0.0433
+TA-0713,SD_10,ur,boundary,True,چار دن سے ہلکا بخار اور گلے میں خراش اور تھکاوٹ ہے,See a Doctor Soon,See a Doctor Soon,True,0.0053,0.7865,0.1841,0.0241
+TA-0714,SD_10,ur,boundary_conversational,True,السلام علیکم، چار دن سے ہلکا بخار اور گلے میں خراش اور تھکاوٹ ہے۔ مجھے کیا کرنا چاہیے؟,See a Doctor Soon,See a Doctor Soon,True,0.0054,0.7918,0.1769,0.0259
+TA-0715,SD_10,ur,boundary_conversational,True,ڈاکٹر صاحب، چار دن سے ہلکا بخار اور گلے میں خراش اور تھکاوٹ ہے، براہ کرم رہنمائی کریں۔,See a Doctor Soon,See a Doctor Soon,True,0.0054,0.7911,0.1777,0.0258
+TA-0716,SD_11,en,clear,False,my right knee aches going up stairs for two weeks mild swelling,See a Doctor Soon,See a Doctor Soon,True,0.0048,0.8783,0.0864,0.0305
+TA-0717,SD_11,en,clear_conversational,False,"Hello, my right knee aches going up stairs for two weeks mild swelling. What should I do?",See a Doctor Soon,See a Doctor Soon,True,0.005,0.8746,0.0898,0.0307
+TA-0718,SD_11,en,clear_conversational,False,"Hi doctor, my right knee aches going up stairs for two weeks mild swelling, please advise.",See a Doctor Soon,See a Doctor Soon,True,0.005,0.8743,0.0898,0.031
+TA-0719,SD_11,en,spelling_typo,False,my right knee aches going up stairs for two weeks mild sweling,See a Doctor Soon,See a Doctor Soon,True,0.0043,0.885,0.078,0.0326
+TA-0720,SD_11,roman_ur,clear,False,do hafton se seedhiyan charhte waqt ghutnay mein dard aur halki sujan hai,See a Doctor Soon,See a Doctor Soon,True,0.0138,0.5957,0.3339,0.0566
+TA-0721,SD_11,roman_ur,clear_conversational,False,"Salam, do hafton se seedhiyan charhte waqt ghutnay mein dard aur halki sujan hai. Kya karna chahiye?",See a Doctor Soon,See a Doctor Soon,True,0.0167,0.552,0.3687,0.0626
+TA-0722,SD_11,roman_ur,clear_conversational,False,"Doctor sahab, do hafton se seedhiyan charhte waqt ghutnay mein dard aur halki sujan hai, mashwara dein.",See a Doctor Soon,See a Doctor Soon,True,0.0162,0.5525,0.3708,0.0605
+TA-0723,SD_11,roman_ur,spelling_typo,False,do hafton se seedhiyan charhte waqt ghutnay mein drd aur halki sujan hai,See a Doctor Soon,See a Doctor Soon,True,0.018,0.564,0.365,0.053
+TA-0724,SD_11,ur,clear,False,دو ہفتوں سے گھٹنے میں درد اور ہلکی سوجن ہے لیکن چل پھر سکتا ہوں,See a Doctor Soon,See a Doctor Soon,True,0.0045,0.8583,0.0921,0.0451
+TA-0725,SD_11,ur,clear_conversational,False,السلام علیکم، دو ہفتوں سے گھٹنے میں درد اور ہلکی سوجن ہے لیکن چل پھر سکتا ہوں۔ مجھے کیا کرنا چاہیے؟,See a Doctor Soon,See a Doctor Soon,True,0.0049,0.8571,0.097,0.041
+TA-0726,SD_11,ur,clear_conversational,False,ڈاکٹر صاحب، دو ہفتوں سے گھٹنے میں درد اور ہلکی سوجن ہے لیکن چل پھر سکتا ہوں، براہ کرم رہنمائی کریں۔,See a Doctor Soon,See a Doctor Soon,True,0.0048,0.8581,0.0962,0.0409
+TA-0727,SD_12,en,chronic,True,fasting blood sugar has been 170 all week feeling slightly more thirsty,See a Doctor Soon,See a Doctor Soon,True,0.1305,0.8026,0.0064,0.0605
+TA-0728,SD_12,en,chronic_conversational,True,"Hello, fasting blood sugar has been 170 all week feeling slightly more thirsty. What should I do?",See a Doctor Soon,See a Doctor Soon,True,0.1289,0.8056,0.0064,0.0591
+TA-0729,SD_12,en,chronic_conversational,True,"Hi doctor, fasting blood sugar has been 170 all week feeling slightly more thirsty, please advise.",See a Doctor Soon,See a Doctor Soon,True,0.1302,0.8036,0.0064,0.0598
+TA-0730,SD_12,en,chronic,True,blood pressure readings around 148 over 94 this week no headache or chest pain,See a Doctor Soon,See a Doctor Soon,True,0.0549,0.7831,0.0052,0.1567
+TA-0731,SD_12,en,chronic_conversational,True,"Hello, blood pressure readings around 148 over 94 this week no headache or chest pain. What should I do?",See a Doctor Soon,See a Doctor Soon,True,0.0551,0.7958,0.0052,0.1439
+TA-0732,SD_12,en,chronic_conversational,True,"Hi doctor, blood pressure readings around 148 over 94 this week no headache or chest pain, please advise.",See a Doctor Soon,See a Doctor Soon,True,0.0571,0.7946,0.0051,0.1433
+TA-0733,SD_12,en,spelling_typo,True,blood pressure readings around 148 over 94 this week no hedache or chest pain,See a Doctor Soon,See a Doctor Soon,True,0.0591,0.7914,0.0057,0.1437
+TA-0734,SD_12,roman_ur,chronic,True,is hafte sugar 175 aa rahi hai aur pyaas thori zyada lag rahi hai,See a Doctor Soon,See a Doctor Soon,True,0.1385,0.7749,0.0061,0.0805
+TA-0735,SD_12,roman_ur,chronic_conversational,True,"Salam, is hafte sugar 175 aa rahi hai aur pyaas thori zyada lag rahi hai. Kya karna chahiye?",See a Doctor Soon,See a Doctor Soon,True,0.1269,0.787,0.0065,0.0796
+TA-0736,SD_12,roman_ur,chronic_conversational,True,"Doctor sahab, is hafte sugar 175 aa rahi hai aur pyaas thori zyada lag rahi hai, mashwara dein.",See a Doctor Soon,See a Doctor Soon,True,0.1258,0.7895,0.0065,0.0781
+TA-0737,SD_12,ur,chronic,True,اس ہفتے شوگر معمول سے زیادہ آ رہی ہے اور پیاس زیادہ لگ رہی ہے,See a Doctor Soon,See a Doctor Soon,True,0.1212,0.7449,0.0114,0.1225
+TA-0738,SD_12,ur,chronic_conversational,True,السلام علیکم، اس ہفتے شوگر معمول سے زیادہ آ رہی ہے اور پیاس زیادہ لگ رہی ہے۔ مجھے کیا کرنا چاہیے؟,See a Doctor Soon,See a Doctor Soon,True,0.1122,0.7681,0.011,0.1087
+TA-0739,SD_12,ur,chronic_conversational,True,ڈاکٹر صاحب، اس ہفتے شوگر معمول سے زیادہ آ رہی ہے اور پیاس زیادہ لگ رہی ہے، براہ کرم رہنمائی کریں۔,See a Doctor Soon,See a Doctor Soon,True,0.1122,0.7678,0.0112,0.1088
+TA-0751,SD_14,en,age_context,False,my 7 year old has had a cough for 10 days eating and playing fine no fever,See a Doctor Soon,See a Doctor Soon,True,0.0056,0.8536,0.1165,0.0244
+TA-0752,SD_14,en,age_context_conversational,False,"Hello, my 7 year old has had a cough for 10 days eating and playing fine no fever. What should I do?",See a Doctor Soon,See a Doctor Soon,True,0.0057,0.857,0.1133,0.024
+TA-0753,SD_14,en,age_context_conversational,False,"Hi doctor, my 7 year old has had a cough for 10 days eating and playing fine no fever, please advise.",See a Doctor Soon,See a Doctor Soon,True,0.0057,0.857,0.1132,0.0241
+TA-0754,SD_14,en,spelling_typo,False,my 7 year old has had a cough for 10 days eating and playing fine no fevr,See a Doctor Soon,See a Doctor Soon,True,0.0056,0.8516,0.1152,0.0276
+TA-0755,SD_14,roman_ur,age_context,False,mera 7 saal ka bacha 10 din se khans raha hai khel kood theek hai bukhar nahi,See a Doctor Soon,Emergency,False,0.4032,0.2771,0.0764,0.2433
+TA-0756,SD_14,roman_ur,age_context_conversational,False,"Salam, mera 7 saal ka bacha 10 din se khans raha hai khel kood theek hai bukhar nahi. Kya karna chahiye?",See a Doctor Soon,Emergency,False,0.3874,0.289,0.0776,0.246
+TA-0757,SD_14,roman_ur,age_context_conversational,False,"Doctor sahab, mera 7 saal ka bacha 10 din se khans raha hai khel kood theek hai bukhar nahi, mashwara dein.",See a Doctor Soon,Emergency,False,0.3831,0.2925,0.0778,0.2467
+TA-0758,SD_14,roman_ur,spelling_typo,False,mera 7 saal ka bacha 10 din se khans raha hai khel kood theek hai bkhar nahi,See a Doctor Soon,Emergency,False,0.3962,0.2625,0.0783,0.263
+TA-0759,SD_14,ur,age_context,False,میرے سات سال کے بچے کو دس دن سے کھانسی ہے لیکن بخار نہیں اور وہ کھیل رہا ہے,See a Doctor Soon,Emergency,False,0.4951,0.2344,0.0938,0.1767
+TA-0760,SD_14,ur,age_context_conversational,False,السلام علیکم، میرے سات سال کے بچے کو دس دن سے کھانسی ہے لیکن بخار نہیں اور وہ کھیل رہا ہے۔ مجھے کیا کرنا چاہیے؟,See a Doctor Soon,Emergency,False,0.4886,0.2318,0.0952,0.1844
+TA-0761,SD_14,ur,age_context_conversational,False,ڈاکٹر صاحب، میرے سات سال کے بچے کو دس دن سے کھانسی ہے لیکن بخار نہیں اور وہ کھیل رہا ہے، براہ کرم رہنمائی کریں۔,See a Doctor Soon,Emergency,False,0.4877,0.2314,0.0953,0.1856
+TA-0910,SC_07,en,clear,False,small shallow scratch on my finger bleeding stopped right away,Self-Care,Self-Care,True,0.3741,0.0393,0.4872,0.0994
+TA-0911,SC_07,en,clear_conversational,False,"Hello, small shallow scratch on my finger bleeding stopped right away. What should I do?",Self-Care,Self-Care,True,0.3733,0.0413,0.4905,0.0949
+TA-0912,SC_07,en,clear_conversational,False,"Hi doctor, small shallow scratch on my finger bleeding stopped right away, please advise.",Self-Care,Self-Care,True,0.3737,0.0404,0.4904,0.0955
+TA-0913,SC_07,en,spelling_typo,False,small shallow scratch on my finger bleding stopped right away,Self-Care,Self-Care,True,0.4136,0.028,0.4623,0.0961
+TA-0914,SC_07,en,clear,False,minor bruise on my shin after bumping into table slight tenderness,Self-Care,Self-Care,True,0.0379,0.0322,0.8914,0.0385
+TA-0915,SC_07,en,clear_conversational,False,"Hello, minor bruise on my shin after bumping into table slight tenderness. What should I do?",Self-Care,Self-Care,True,0.0382,0.0349,0.8889,0.0381
+TA-0916,SC_07,en,clear_conversational,False,"Hi doctor, minor bruise on my shin after bumping into table slight tenderness, please advise.",Self-Care,Self-Care,True,0.0389,0.0335,0.8888,0.0389
+TA-0917,SC_07,roman_ur,clear,False,ungli par chota sa kharash laga tha khoon foran ruk gaya,Self-Care,Emergency,False,0.5861,0.1271,0.0883,0.1985
+TA-0918,SC_07,roman_ur,clear_conversational,False,"Salam, ungli par chota sa kharash laga tha khoon foran ruk gaya. Kya karna chahiye?",Self-Care,Emergency,False,0.5735,0.1381,0.0913,0.197
+TA-0919,SC_07,roman_ur,clear_conversational,False,"Doctor sahab, ungli par chota sa kharash laga tha khoon foran ruk gaya, mashwara dein.",Self-Care,Emergency,False,0.574,0.1378,0.0909,0.1973
+TA-0920,SC_07,ur,clear,False,انگلی پر معمولی خراش آئی تھی اور خون فوراً رک گیا,Self-Care,Self-Care,True,0.0306,0.0231,0.8834,0.0628
+TA-0921,SC_07,ur,clear_conversational,False,السلام علیکم، انگلی پر معمولی خراش آئی تھی اور خون فوراً رک گیا۔ مجھے کیا کرنا چاہیے؟,Self-Care,Self-Care,True,0.0306,0.0256,0.882,0.0618
+TA-0922,SC_07,ur,clear_conversational,False,ڈاکٹر صاحب، انگلی پر معمولی خراش آئی تھی اور خون فوراً رک گیا، براہ کرم رہنمائی کریں۔,Self-Care,Self-Care,True,0.0305,0.0254,0.8826,0.0615
+TA-0957,SC_11,en,clear,False,feeling tired and sleepy today because I stayed up late studying,Self-Care,Urgent,False,0.1755,0.256,0.1602,0.4083
+TA-0958,SC_11,en,clear_conversational,False,"Hello, feeling tired and sleepy today because I stayed up late studying. What should I do?",Self-Care,Urgent,False,0.1825,0.262,0.1658,0.3896
+TA-0959,SC_11,en,clear_conversational,False,"Hi doctor, feeling tired and sleepy today because I stayed up late studying, please advise.",Self-Care,Urgent,False,0.1858,0.2536,0.1681,0.3926
+TA-0960,SC_11,roman_ur,clear,False,raat ko der se sone ki wajah se aaj thakan aur neend aa rahi hai,Self-Care,Self-Care,True,0.1971,0.1943,0.3342,0.2744
+TA-0961,SC_11,roman_ur,clear_conversational,False,"Salam, raat ko der se sone ki wajah se aaj thakan aur neend aa rahi hai. Kya karna chahiye?",Self-Care,Self-Care,True,0.1947,0.198,0.3302,0.2771
+TA-0962,SC_11,roman_ur,clear_conversational,False,"Doctor sahab, raat ko der se sone ki wajah se aaj thakan aur neend aa rahi hai, mashwara dein.",Self-Care,Self-Care,True,0.1893,0.2015,0.3318,0.2773
+TA-0963,SC_11,ur,clear,False,رات دیر سے سونے کی وجہ سے آج تھکاوٹ محسوس ہو رہی ہے,Self-Care,Emergency,False,0.4325,0.1782,0.092,0.2974
+TA-0964,SC_11,ur,clear_conversational,False,السلام علیکم، رات دیر سے سونے کی وجہ سے آج تھکاوٹ محسوس ہو رہی ہے۔ مجھے کیا کرنا چاہیے؟,Self-Care,Emergency,False,0.4456,0.1791,0.0917,0.2836
+TA-0965,SC_11,ur,clear_conversational,False,ڈاکٹر صاحب، رات دیر سے سونے کی وجہ سے آج تھکاوٹ محسوس ہو رہی ہے، براہ کرم رہنمائی کریں۔,Self-Care,Emergency,False,0.4452,0.1797,0.0922,0.2829
+TA-1006,SC_16,en,vague,True,feeling a little off and slightly tired since this morning nothing severe,Self-Care,Self-Care,True,0.0191,0.0216,0.6224,0.337
+TA-1007,SC_16,en,vague_conversational,True,"Hello, feeling a little off and slightly tired since this morning nothing severe. What should I do?",Self-Care,Self-Care,True,0.0197,0.0245,0.6207,0.3352
+TA-1008,SC_16,en,vague_conversational,True,"Hi doctor, feeling a little off and slightly tired since this morning nothing severe, please advise.",Self-Care,Self-Care,True,0.0197,0.0236,0.6221,0.3346
+TA-1009,SC_16,roman_ur,vague,True,aaj subah se tabiyat thori sust lag rahi hai koi khaas dard ya bukhar nahi,Self-Care,See a Doctor Soon,False,0.0773,0.4146,0.2358,0.2724
+TA-1010,SC_16,roman_ur,vague_conversational,True,"Salam, aaj subah se tabiyat thori sust lag rahi hai koi khaas dard ya bukhar nahi. Kya karna chahiye?",Self-Care,See a Doctor Soon,False,0.0734,0.425,0.2298,0.2718
+TA-1011,SC_16,roman_ur,vague_conversational,True,"Doctor sahab, aaj subah se tabiyat thori sust lag rahi hai koi khaas dard ya bukhar nahi, mashwara dein.",Self-Care,See a Doctor Soon,False,0.0711,0.4299,0.2282,0.2708
+TA-1012,SC_16,roman_ur,spelling_typo,True,aaj subah se tabiyat thori sust lag rahi hai koi khaas dard ya bkhar nahi,Self-Care,See a Doctor Soon,False,0.0724,0.4092,0.2327,0.2857
+TA-1013,SC_16,ur,vague,True,آج صبح سے طبیعت تھوڑی سست ہے لیکن کوئی درد یا بخار نہیں,Self-Care,Urgent,False,0.0604,0.21,0.352,0.3776
+TA-1014,SC_16,ur,vague_conversational,True,السلام علیکم، آج صبح سے طبیعت تھوڑی سست ہے لیکن کوئی درد یا بخار نہیں۔ مجھے کیا کرنا چاہیے؟,Self-Care,Urgent,False,0.0686,0.2178,0.3438,0.3699
+TA-1015,SC_16,ur,vague_conversational,True,ڈاکٹر صاحب، آج صبح سے طبیعت تھوڑی سست ہے لیکن کوئی درد یا بخار نہیں، براہ کرم رہنمائی کریں۔,Self-Care,Urgent,False,0.068,0.22,0.3424,0.3695
+TA-1041,SC_19,en,clear,False,mild dry chapped lips and scratchy throat from dry air conditioning,Self-Care,Self-Care,True,0.0417,0.0326,0.8987,0.0269
+TA-1042,SC_19,en,clear_conversational,False,"Hello, mild dry chapped lips and scratchy throat from dry air conditioning. What should I do?",Self-Care,Self-Care,True,0.0412,0.035,0.8966,0.0272
+TA-1043,SC_19,en,clear_conversational,False,"Hi doctor, mild dry chapped lips and scratchy throat from dry air conditioning, please advise.",Self-Care,Self-Care,True,0.0414,0.0346,0.8965,0.0275
+TA-1044,SC_19,roman_ur,clear,False,khushk hawa ki wajah se hont phat rahe hain aur gala halka khushk hai,Self-Care,Self-Care,True,0.0795,0.0915,0.738,0.091
+TA-1045,SC_19,roman_ur,clear_conversational,False,"Salam, khushk hawa ki wajah se hont phat rahe hain aur gala halka khushk hai. Kya karna chahiye?",Self-Care,Self-Care,True,0.0765,0.0933,0.7342,0.096
+TA-1046,SC_19,roman_ur,clear_conversational,False,"Doctor sahab, khushk hawa ki wajah se hont phat rahe hain aur gala halka khushk hai, mashwara dein.",Self-Care,Self-Care,True,0.0742,0.0944,0.7385,0.0928
+TA-1047,SC_19,ur,clear,False,خشک ہوا کی وجہ سے ہونٹ خشک ہیں اور گلا ہلکا خشک لگ رہا ہے,Self-Care,Self-Care,True,0.0952,0.0753,0.7183,0.1112
+TA-1048,SC_19,ur,clear_conversational,False,السلام علیکم، خشک ہوا کی وجہ سے ہونٹ خشک ہیں اور گلا ہلکا خشک لگ رہا ہے۔ مجھے کیا کرنا چاہیے؟,Self-Care,Self-Care,True,0.0887,0.0804,0.7146,0.1162
+TA-1049,SC_19,ur,clear_conversational,False,ڈاکٹر صاحب، خشک ہوا کی وجہ سے ہونٹ خشک ہیں اور گلا ہلکا خشک لگ رہا ہے، براہ کرم رہنمائی کریں۔,Self-Care,Self-Care,True,0.0888,0.081,0.7141,0.1161

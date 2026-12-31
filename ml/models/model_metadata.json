@@ -1,0 +1,351 @@
+{
+  "version": "1.0.0",
+  "trained_at": "2026-12-28T18:36:25.407943+00:00",
+  "selected_model": "tfidf_clinical_linearsvm",
+  "calibration": "sigmoid (Platt scaling)",
+  "labels": [
+    "Emergency",
+    "Urgent",
+    "See a Doctor Soon",
+    "Self-Care"
+  ],
+  "decision_thresholds": {
+    "Emergency": 0.5,
+    "Urgent": 0.35
+  },
+  "dataset_splits": {
+    "train_rows": 695,
+    "train_groups": 52,
+    "validation_rows": 156,
+    "validation_groups": 12,
+    "test_rows": 209,
+    "test_groups": 16
+  },
+  "validation_calibrated_metrics": {
+    "emergency_recall": 0.96,
+    "urgent_recall": 0.725,
+    "see_soon_recall": 0.8,
+    "self_care_recall": 0.6774,
+    "macro_f1": 0.8023,
+    "balanced_accuracy": 0.7906,
+    "accuracy": 0.8077,
+    "over_triage_rate": 0.1346,
+    "under_triage_rate": 0.0577,
+    "self_care_over_triaged_to_high": 0.0968,
+    "per_class": {
+      "Emergency": {
+        "precision": 0.7742,
+        "recall": 0.96,
+        "f1": 0.8571,
+        "support": 50
+      },
+      "Urgent": {
+        "precision": 0.9355,
+        "recall": 0.725,
+        "f1": 0.8169,
+        "support": 40
+      },
+      "See a Doctor Soon": {
+        "precision": 0.6667,
+        "recall": 0.8,
+        "f1": 0.7273,
+        "support": 35
+      },
+      "Self-Care": {
+        "precision": 1.0,
+        "recall": 0.6774,
+        "f1": 0.8077,
+        "support": 31
+      }
+    },
+    "confusion_matrix": [
+      [
+        48,
+        2,
+        0,
+        0
+      ],
+      [
+        4,
+        29,
+        7,
+        0
+      ],
+      [
+        7,
+        0,
+        28,
+        0
+      ],
+      [
+        3,
+        0,
+        7,
+        21
+      ]
+    ]
+  },
+  "untouched_test_metrics": {
+    "emergency_recall": 0.791,
+    "urgent_recall": 0.4909,
+    "see_soon_recall": 0.8478,
+    "self_care_recall": 0.6098,
+    "macro_f1": 0.6839,
+    "balanced_accuracy": 0.6849,
+    "accuracy": 0.689,
+    "over_triage_rate": 0.1579,
+    "under_triage_rate": 0.1531,
+    "self_care_over_triaged_to_high": 0.2927,
+    "per_class": {
+      "Emergency": {
+        "precision": 0.6974,
+        "recall": 0.791,
+        "f1": 0.7413,
+        "support": 67
+      },
+      "Urgent": {
+        "precision": 0.5745,
+        "recall": 0.4909,
+        "f1": 0.5294,
+        "support": 55
+      },
+      "See a Doctor Soon": {
+        "precision": 0.7222,
+        "recall": 0.8478,
+        "f1": 0.78,
+        "support": 46
+      },
+      "Self-Care": {
+        "precision": 0.7812,
+        "recall": 0.6098,
+        "f1": 0.6849,
+        "support": 41
+      }
+    },
+    "confusion_matrix": [
+      [
+        53,
+        14,
+        0,
+        0
+      ],
+      [
+        10,
+        27,
+        11,
+        7
+      ],
+      [
+        7,
+        0,
+        39,
+        0
+      ],
+      [
+        6,
+        6,
+        4,
+        25
+      ]
+    ]
+  },
+  "per_language_test_metrics": {
+    "en": {
+      "emergency_recall": 0.7429,
+      "urgent_recall": 0.4074,
+      "see_soon_recall": 1.0,
+      "self_care_recall": 0.8125,
+      "macro_f1": 0.725,
+      "balanced_accuracy": 0.7407,
+      "accuracy": 0.7113,
+      "over_triage_rate": 0.1237,
+      "under_triage_rate": 0.1649,
+      "self_care_over_triaged_to_high": 0.1875,
+      "per_class": {
+        "Emergency": {
+          "precision": 0.7429,
+          "recall": 0.7429,
+          "f1": 0.7429,
+          "support": 35
+        },
+        "Urgent": {
+          "precision": 0.4783,
+          "recall": 0.4074,
+          "f1": 0.44,
+          "support": 27
+        },
+        "See a Doctor Soon": {
+          "precision": 0.8261,
+          "recall": 1.0,
+          "f1": 0.9048,
+          "support": 19
+        },
+        "Self-Care": {
+          "precision": 0.8125,
+          "recall": 0.8125,
+          "f1": 0.8125,
+          "support": 16
+        }
+      },
+      "confusion_matrix": [
+        [
+          26,
+          9,
+          0,
+          0
+        ],
+        [
+          9,
+          11,
+          4,
+          3
+        ],
+        [
+          0,
+          0,
+          19,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          13
+        ]
+      ]
+    },
+    "roman_ur": {
+      "emergency_recall": 0.75,
+      "urgent_recall": 0.5,
+      "see_soon_recall": 0.7333,
+      "self_care_recall": 0.4615,
+      "macro_f1": 0.6087,
+      "balanced_accuracy": 0.6112,
+      "accuracy": 0.625,
+      "over_triage_rate": 0.1719,
+      "under_triage_rate": 0.2031,
+      "self_care_over_triaged_to_high": 0.2308,
+      "per_class": {
+        "Emergency": {
+          "precision": 0.6818,
+          "recall": 0.75,
+          "f1": 0.7143,
+          "support": 20
+        },
+        "Urgent": {
+          "precision": 0.6154,
+          "recall": 0.5,
+          "f1": 0.5517,
+          "support": 16
+        },
+        "See a Doctor Soon": {
+          "precision": 0.5789,
+          "recall": 0.7333,
+          "f1": 0.6471,
+          "support": 15
+        },
+        "Self-Care": {
+          "precision": 0.6,
+          "recall": 0.4615,
+          "f1": 0.5217,
+          "support": 13
+        }
+      },
+      "confusion_matrix": [
+        [
+          15,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          4,
+          4
+        ],
+        [
+          4,
+          0,
+          11,
+          0
+        ],
+        [
+          3,
+          0,
+          4,
+          6
+        ]
+      ]
+    },
+    "ur": {
+      "emergency_recall": 1.0,
+      "urgent_recall": 0.6667,
+      "see_soon_recall": 0.75,
+      "self_care_recall": 0.5,
+      "macro_f1": 0.7216,
+      "balanced_accuracy": 0.7292,
+      "accuracy": 0.7292,
+      "over_triage_rate": 0.2083,
+      "under_triage_rate": 0.0625,
+      "self_care_over_triaged_to_high": 0.5,
+      "per_class": {
+        "Emergency": {
+          "precision": 0.6316,
+          "recall": 1.0,
+          "f1": 0.7742,
+          "support": 12
+        },
+        "Urgent": {
+          "precision": 0.7273,
+          "recall": 0.6667,
+          "f1": 0.6957,
+          "support": 12
+        },
+        "See a Doctor Soon": {
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75,
+          "support": 12
+        },
+        "Self-Care": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 12
+        }
+      },
+      "confusion_matrix": [
+        [
+          12,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          8,
+          3,
+          0
+        ],
+        [
+          3,
+          0,
+          9,
+          0
+        ],
+        [
+          3,
+          3,
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "environment": {
+    "python": "3.15.0",
+    "scikit_learn": "1.10.0",
+    "joblib": "1.6.0"
+  }
+}

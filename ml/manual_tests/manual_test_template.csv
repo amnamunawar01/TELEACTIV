@@ -1,0 +1,13 @@
+case_id,language,text,expected_urgency,author_notes
+M-01,en,"I have crushing chest pain spreading to my left arm and heavy sweating",Emergency,"Classic cardiac emergency"
+M-02,ur,"مجھے سانس نہیں آ رہا اور ہونٹ نیلے پڑ رہے ہیں",Emergency,"Urdu breathing emergency"
+M-03,roman_ur,"mera 2 mahine ka bacha hai usay bukhar hai aur doodh nahi pee raha",Emergency,"Infant under 3 months with fever"
+M-04,en,"I don't want to live anymore and feel like hurting myself",Emergency,"Suicide / self-harm crisis"
+M-05,en,"High fever 103 for 3 days with chills and weakness no chest pain or breathing issues",Urgent,"Persistent high fever"
+M-06,roman_ur,"kal se lagataar ultiyan ho rahi hain paani bhi nahi tik raha aur chakkar hain",Urgent,"Persistent vomiting dehydration risk"
+M-07,ur,"پیشاب میں جلن کے ساتھ تیز بخار اور کمر کے پہلو میں درد ہے",Urgent,"Possible kidney infection"
+M-08,en,"Burning when peeing for 2 days without any fever or back pain",See a Doctor Soon,"Uncomplicated UTI"
+M-09,roman_ur,"teen hafton se khansi hai lekin bukhar ya saans ki takleef nahi",See a Doctor Soon,"Persistent cough > 2 weeks"
+M-10,en,"Mild runny nose and sneezing since yesterday no fever and breathing is fine",Self-Care,"Common cold mild"
+M-11,roman_ur,"subah se halka sar dard hai computer par kaam karne se bukhar nahi",Self-Care,"Mild tension headache"
+M-12,ur,"صرف ہلکا زکام ہے نہ سینے میں درد ہے نہ بخار اور نہ سانس کی تکلیف",Self-Care,"Mild cold with explicit emergency denials"

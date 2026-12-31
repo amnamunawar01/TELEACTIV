@@ -1,0 +1,5 @@
+,pred_Emergency,pred_Urgent,pred_See a Doctor Soon,pred_Self-Care
+true_Emergency,53,14,0,0
+true_Urgent,10,27,11,7
+true_See a Doctor Soon,7,0,39,0
+true_Self-Care,6,6,4,25

@@ -1,0 +1,105 @@
+{
+  "srs_required_labels": [
+    "Emergency",
+    "See a Doctor Soon",
+    "Self-Care",
+    "Urgent"
+  ],
+  "datasets": [
+    {
+      "name": "Kaggle Disease Symptom Prediction Dataset (dataset.csv + supporting CSVs)",
+      "files": [
+        "dataset.csv",
+        "Symptom-severity.csv",
+        "symptom_Description.csv",
+        "symptom_precaution.csv"
+      ],
+      "rows": 4920,
+      "columns": [
+        "Disease",
+        "Symptom_1",
+        "Symptom_2",
+        "Symptom_3",
+        "Symptom_4",
+        "Symptom_5",
+        "Symptom_6",
+        "Symptom_7",
+        "Symptom_8",
+        "Symptom_9",
+        "Symptom_10",
+        "Symptom_11",
+        "Symptom_12",
+        "Symptom_13",
+        "Symptom_14",
+        "Symptom_15",
+        "Symptom_16",
+        "Symptom_17"
+      ],
+      "unique_rows": 304,
+      "exact_duplicates": 4616,
+      "duplicate_rate_pct": 93.82,
+      "distinct_diseases": 41,
+      "rows_per_disease_min_max": [
+        120,
+        120
+      ],
+      "severity_table_symptoms": 133,
+      "description_rows": 41,
+      "precaution_rows": 41,
+      "has_teleactiv_urgency_labels": false,
+      "languages": [
+        "English (underscore tokens only, no natural sentences)"
+      ],
+      "licence_status": "Community Kaggle upload (no verified clinical governance / unclear upstream licence; commonly CC0/DbCL re-uploads of academic symptom tables).",
+      "suitability_verdict": "UNSUITABLE FOR TRIAGE SUPERVISION. Contains disease names mapped to fixed symptom lists with 93.8% exact duplicate rows and NO urgency labels (Emergency / Urgent / See a Doctor Soon / Self-Care). Never pretend disease names map cleanly to urgency."
+    },
+    {
+      "name": "Existing Parquet Triage Dataset (train/validation parquet from Module 1)",
+      "files": [
+        "train-00000-of-00001.parquet",
+        "validation-00000-of-00001.parquet"
+      ],
+      "train_rows": 1112,
+      "validation_rows": 278,
+      "test_rows": 0,
+      "columns": [
+        "instruction",
+        "input",
+        "output",
+        "specialty",
+        "urgency",
+        "confidence",
+        "id"
+      ],
+      "train_exact_duplicates": 4,
+      "val_exact_duplicates": 1,
+      "exact_train_val_overlap": 0,
+      "near_duplicate_val_ge_0_80": 0,
+      "near_duplicate_val_ge_0_70": 5,
+      "avg_max_val_train_cosine": 0.173,
+      "train_label_distribution": {
+        "Routine": 547,
+        "Urgent": 381,
+        "Emergency": 95,
+        "Observation": 89
+      },
+      "val_label_distribution": {
+        "Routine": 147,
+        "Urgent": 91,
+        "Observation": 23,
+        "Emergency": 17
+      },
+      "imbalance_ratio_max_to_min": 6.15,
+      "matches_srs_labels": false,
+      "label_mismatch_detail": "Found ['Emergency', 'Observation', 'Routine', 'Urgent']; missing ['See a Doctor Soon', 'Self-Care']; extra ['Observation', 'Routine'].",
+      "leakage_risks": [
+        "The 'output' column contains the ground-truth urgency answer and must never be used as a feature.",
+        "Inputs are structured LLM-style templates ('Patient Symptoms: ...\\nDemographics: ...\\nDuration: ...\\nSeverity: ...'), unlike short chat messages from real patients.",
+        "No untouched test split exists.",
+        "English-only; zero Urdu or Roman Urdu examples."
+      ],
+      "licence_status": "Unattributed LLM-generated medical instruction parquet without clinical sign-off or clear open licence metadata.",
+      "suitability_verdict": "UNSUITABLE AS PRIMARY TRAINING DATA. Wrong label taxonomy (Routine/Observation instead of See a Doctor Soon/Self-Care), English-only templated paragraphs, strong class imbalance (6.1x), and no test set."
+    }
+  ]
+}

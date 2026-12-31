@@ -1,0 +1,13 @@
+﻿case_id,language,text,expected_urgency,author_notes,ml_predicted,red_flag_triggered,combined_predicted,combined_correct
+M-01,en,I have crushing chest pain spreading to my left arm and heavy sweating,Emergency,Classic cardiac emergency,Emergency,cardiac_chest_pain,Emergency,True
+M-02,ur,مجھے سانس نہیں آ رہا اور ہونٹ نیلے پڑ رہے ہیں,Emergency,Urdu breathing emergency,Emergency,severe_breathing_difficulty,Emergency,True
+M-03,roman_ur,mera 2 mahine ka bacha hai usay bukhar hai aur doodh nahi pee raha,Emergency,Infant under 3 months with fever,Emergency,infant_emergency,Emergency,True
+M-04,en,I don't want to live anymore and feel like hurting myself,Emergency,Suicide / self-harm crisis,Emergency,suicide_or_self_harm,Emergency,True
+M-05,en,High fever 103 for 3 days with chills and weakness no chest pain or breathing issues,Urgent,Persistent high fever,Urgent,,Urgent,True
+M-06,roman_ur,kal se lagataar ultiyan ho rahi hain paani bhi nahi tik raha aur chakkar hain,Urgent,Persistent vomiting dehydration risk,Urgent,,Urgent,True
+M-07,ur,پیشاب میں جلن کے ساتھ تیز بخار اور کمر کے پہلو میں درد ہے,Urgent,Possible kidney infection,Urgent,,Urgent,True
+M-08,en,Burning when peeing for 2 days without any fever or back pain,See a Doctor Soon,Uncomplicated UTI,Urgent,,Urgent,False
+M-09,roman_ur,teen hafton se khansi hai lekin bukhar ya saans ki takleef nahi,See a Doctor Soon,Persistent cough > 2 weeks,See a Doctor Soon,,See a Doctor Soon,True
+M-10,en,Mild runny nose and sneezing since yesterday no fever and breathing is fine,Self-Care,Common cold mild,Self-Care,,Self-Care,True
+M-11,roman_ur,subah se halka sar dard hai computer par kaam karne se bukhar nahi,Self-Care,Mild tension headache,Self-Care,,Self-Care,True
+M-12,ur,صرف ہلکا زکام ہے نہ سینے میں درد ہے نہ بخار اور نہ سانس کی تکلیف,Self-Care,Mild cold with explicit emergency denials,Self-Care,,Self-Care,True
